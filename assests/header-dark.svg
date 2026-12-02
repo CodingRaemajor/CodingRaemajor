@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Parth Patel — Software Systems Engineering, Edge AI &amp; EdTech">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#0B1124" />
+      <stop offset="100%" stop-color="#111834" />
+    </linearGradient>
+
+    <radialGradient id="nebula-glow" cx="80%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="planet-grad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="45%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 6.5s ease-in-out infinite 1.4s; }
+      .twinkle-c { animation: twinkle 5.1s ease-in-out infinite 2.6s; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .orbit-slow { transform-origin: 738px 130px; animation: spin 28s linear infinite; }
+      .orbit-med { transform-origin: 738px 130px; animation: spin 16s linear infinite reverse; }
+      .orbit-fast { transform-origin: 738px 130px; animation: spin 10s linear infinite; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="900" height="260" rx="14" fill="url(#bg-dark)" stroke="#1E293B" stroke-width="1.5" />
+  <rect width="900" height="260" rx="14" fill="url(#nebula-glow)" />
+
+  
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.45">
+    <line x1="0" y1="65" x2="900" y2="65" />
+    <line x1="0" y1="195" x2="900" y2="195" />
+    <line x1="590" y1="0" x2="590" y2="260" stroke-dasharray="3 5" />
+    <line x1="738" y1="0" x2="738" y2="260" stroke-dasharray="2 6" />
+  </g>
+
+  
+  <g fill="#E2E8F0">
+    <circle cx="88" cy="28" r="1.1" class="twinkle-a" />
+    <circle cx="215" cy="48" r="0.9" class="twinkle-b" />
+    <circle cx="372" cy="24" r="1.2" class="twinkle-c" />
+    <circle cx="486" cy="52" r="0.8" class="twinkle-a" />
+    <circle cx="555" cy="22" r="1.3" class="twinkle-b" />
+    <circle cx="628" cy="36" r="1.0" class="twinkle-c" />
+    <circle cx="842" cy="34" r="1.4" class="twinkle-a" />
+    <circle cx="870" cy="95" r="0.9" class="twinkle-b" />
+    <circle cx="855" cy="218" r="1.2" class="twinkle-c" />
+    <circle cx="614" cy="228" r="1.0" class="twinkle-a" />
+    <circle cx="525" cy="236" r="0.9" class="twinkle-b" />
+    <circle cx="320" cy="242" r="1.1" class="twinkle-c" />
+    <circle cx="34" cy="186" r="0.9" class="twinkle-b" />
+    <circle cx="28" cy="78" r="1.1" class="twinkle-a" />
+  </g>
+
+  
+  <g stroke="#38BDF8" stroke-width="1.2" opacity="0.55" fill="none">
+    <path d="M18 32 L18 18 L32 18" />
+    <path d="M868 18 L882 18 L882 32" />
+    <path d="M18 228 L18 242 L32 242" />
+    <path d="M868 242 L882 242 L882 228" />
+  </g>
+
+  
+  <circle cx="54" cy="44" r="3.5" fill="#34D399" filter="url(#glow)" class="pulse-dot" />
+  <text x="68" y="48" fill="#94A3B8" font-size="11" letter-spacing="1.6" class="mono">
+    TELEMETRY ACTIVE // 50.45° N, 104.62° W // LOCAL-FIRST
+  </text>
+
+  
+  <text x="48" y="108" fill="#F8FAFC" font-size="42" font-weight="800" letter-spacing="5" class="sans">
+    PARTH PATEL
+  </text>
+  <text x="50" y="135" fill="#7DD3FC" font-size="12.5" font-weight="600" letter-spacing="2.2" class="mono">
+    SOFTWARE SYSTEMS ENGINEERING · EDGE AI &amp; EDTECH
+  </text>
+
+  
+  <rect x="48" y="152" width="460" height="1.5" fill="url(#accent-line)" />
+
+  
+  <text x="48" y="182" fill="#CBD5E1" font-size="14.5" class="sans">
+    Most AI goes dark when the signal drops. I engineer what runs off-grid.
+  </text>
+
+  
+  <g class="mono" font-size="10.5" font-weight="600">
+    <rect x="48" y="204" width="154" height="24" rx="5" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="125" y="220" text-anchor="middle" fill="#BAE6FD">PAYLOAD: OFFKLASS</text>
+
+    <rect x="212" y="204" width="144" height="24" rx="5" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45" />
+    <text x="284" y="220" text-anchor="middle" fill="#C7D2FE">ON-DEVICE LLMS</text>
+
+    <rect x="366" y="204" width="136" height="24" rx="5" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4" />
+    <text x="434" y="220" text-anchor="middle" fill="#A7F3D0">ZERO-WIFI READY</text>
+  </g>
+
+  
+  <g>
+    
+    <circle cx="738" cy="130" r="96" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 5" />
+    
+    <circle cx="738" cy="130" r="68" fill="none" stroke="#4F46E5" stroke-width="1" stroke-opacity="0.55" />
+    
+    <circle cx="738" cy="130" r="44" fill="none" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5" />
+    
+    <ellipse cx="738" cy="130" rx="56" ry="15" transform="rotate(-22 738 130)" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-opacity="0.55" />
+
+    
+    <circle cx="738" cy="130" r="24" fill="url(#planet-grad)" filter="url(#glow)" />
+    <circle cx="738" cy="130" r="24" fill="none" stroke="#BAE6FD" stroke-width="0.7" stroke-opacity="0.5" />
+
+    
+    <g class="orbit-slow">
+      <circle cx="738" cy="34" r="4" fill="#38BDF8" filter="url(#glow)" />
+    </g>
+    <g class="orbit-med">
+      <circle cx="806" cy="130" r="3.2" fill="#A5B4FC" filter="url(#glow)" />
+    </g>
+    <g class="orbit-fast">
+      <circle cx="738" cy="174" r="2.6" fill="#34D399" filter="url(#glow)" />
+    </g>
+
+    
+    <text x="738" y="246" text-anchor="middle" fill="#64748B" font-size="9.5" letter-spacing="1.8" class="mono">
+      ORBITAL NODE · CODINGRAEMAJOR
+    </text>
+  </g>
+</svg>
