@@ -1,152 +1,131 @@
+```text
+┌───────────────────────────────────────────────────────────────────────┐
+│  PARTH PATEL  ·  SOFTWARE SYSTEMS ENGINEERING  ·  REGINA, CANADA      │
+├───────────────────────────────────────────────────────────────────────┤
+│  THESIS     Most AI breaks when the Wi-Fi drops. I build what stays.  │
+│  BUILDING   Offklass — On-device AI tutoring & offline EdTech         │
+│  STACK      On-Device LLMs · RAG · React Native · Python · C++        │
+└───────────────────────────────────────────────────────────────────────┘
+```
+
 <div align="center">
 
-# Parth Patel
-
-### Software Systems Engineering Student • AI/ML & EdTech Developer • Product-Focused Builder
-
-I build practical AI systems, offline-first learning products, and full-stack applications designed for real users and real-world constraints.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://parth-portfolio-main.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-patel-4036272a4/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iparth2166@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-parth--portfolio-0D1117?style=flat-square&logo=vercel&logoColor=white)](https://parth-portfolio-main.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Parth%20Patel-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/parth-patel-4036272a4/)
+[![Email](https://img.shields.io/badge/EMAIL-iparth2166%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:iparth2166@gmail.com)
 
 </div>
 
+Software Systems Engineering student at the **University of Regina** building edge-first AI, retrieval systems, and full-stack mobile products engineered for low-connectivity hardware and real operational constraints.
+
 ---
 
-## About Me
+### Flagship System
 
-I am a **Software Systems Engineering student at the University of Regina** focused on turning ambitious ideas into usable software. My work spans **artificial intelligence, mobile development, EdTech, healthcare technology, cybersecurity, and applied machine learning**.
+#### [Offklass](https://github.com/CodingRaemajor/offklass-expo) `ACTIVE` `SOLO FOUNDER`
 
-I am especially interested in systems that are:
+An offline-first, multilingual learning platform for Grades 3–11 (Grade 4 Mathematics MVP) built to run an AI tutor, video lessons, quizzes, and flashcards directly on everyday Android devices—without cloud API dependencies or continuous internet.
 
-- **Intelligent** — LLMs, retrieval-augmented generation, embeddings, vector search, and machine learning
-- **Practical** — built around real workflows, measurable needs, and deployment constraints
-- **Accessible** — offline-capable, multilingual, privacy-conscious, and usable on lower-resource devices
+```text
+  [Android Device · Zero-Connectivity Mode]
+     ├── Multilingual Curriculum · Preloaded Video · Quizzes & Flashcards
+     └── Local Inference Layer (llama.rn / llama.cpp)
+            └── Quantized GGUF (SmolLM2 · Qwen2.5) ──▶ On-Device AI Tutor
+```
 
-My current priority is building and improving **Offklass**, an offline-first learning platform that brings on-device AI tutoring to students without requiring continuous internet access.
+`React Native` `Expo` `TypeScript` `llama.rn` `llama.cpp` `SmolLM2` `Qwen2.5`
 
-## Current Focus
+> [!NOTE]
+> Currently focused on Android local inference performance, low-RAM quantization trade-offs, and responsive educational UX for younger learners.
 
-- On-device and offline AI inference for Android
-- Retrieval-augmented generation with reliable source citations
-- AI-assisted educational experiences for younger learners
-- Secure and privacy-conscious AI product design
-- Production-ready React, Next.js, and React Native applications
-- Project leadership, product planning, and technical execution
+---
 
-## Selected Projects
-
-| Project | What it does | Core technologies |
-| --- | --- | --- |
-| [**Offklass**](https://github.com/CodingRaemajor/offklass-expo) | Offline-first, multilingual learning platform for Grades 3–11. The current MVP focuses on Grade 4 Mathematics with local AI tutoring, videos, quizzes, and flashcards. | React Native, Expo, TypeScript, `llama.rn`, `llama.cpp`, SmolLM2, Qwen2.5 |
-| [**Askian AI**](https://github.com/CodingRaemajor/AskianBeta) | RAG-based assistant for University of Regina resources, designed to answer student questions using retrieved information and source citations. | Next.js, TypeScript, embeddings, vector retrieval, RAG |
-| [**MediLink AI**](https://github.com/CodingRaemajor/MediLinkAI) | Healthcare support platform for symptom triage, emergency alerts, and rural-access workflows. | Python, Streamlit, AWS SNS, DynamoDB |
-| [**MindScope AI**](https://github.com/CodingRaemajor/MindScopeAI) | Mental-health text exploration system using semantic retrieval across more than 86,000 indexed posts. | Python, NLP, embeddings, MongoDB Atlas Vector Search |
-| [**FraudGuardAI**](https://github.com/CodingRaemajor/FraudGuardAI) | AI-assisted fraud, phishing, and suspicious-message support system developed through Salesforce Agentforce workflows. | Salesforce Agentforce, AI workflows, security-focused design |
-| [**IoT Anomaly Detector**](https://github.com/CodingRaemajor/IoT_Anomaly_Detector) | Machine-learning system for identifying unusual patterns in real-time sensor data. | Python, machine learning, streaming data |
-| [**StockMarketBot**](https://github.com/CodingRaemajor/StockMarketBot) | Market analytics and portfolio-assistance project with technical indicators, charting, and alert workflows. | Python, financial data, analytics, automation |
-| [**ClinicQ**](https://github.com/CodingRaemajor/reginahealthcare) | Local healthcare queue-management concept built for UR HACKS. | Full-stack development, healthcare workflow design |
-
-## Technical Skills
-
-### Languages
-
-`Python` `TypeScript` `JavaScript` `C++`
-
-### AI and Machine Learning
-
-`LLMs` `NLP` `Embeddings` `RAG` `Vector Search` `Text Classification` `Adversarial AI` `Quantized Models` `llama.cpp` `OpenAI API`
-
-### Frontend and Mobile
-
-`React` `Next.js` `React Native` `Expo` `Tailwind CSS` `Responsive UI` `Mobile Development`
-
-### Backend and Data
-
-`FastAPI` `Flask` `Node.js` `REST APIs` `MongoDB` `MongoDB Atlas Vector Search` `PostgreSQL` `AsyncStorage`
-
-### Cloud and Platforms
-
-`AWS` `Google Cloud` `Vercel` `Salesforce Agentforce` `GitHub Pages`
-
-### Developer Tools
-
-`Git` `GitHub` `VS Code` `Android Studio` `Streamlit`
-
-### Design and 3D
-
-`AutoCAD` `Blender` `3D Visualization` `UI/UX Prototyping`
-
-## Areas of Interest
+### Selected Engineering Work
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### AI Systems
+#### [Askian AI](https://github.com/CodingRaemajor/AskianBeta) `RAG`
+Campus knowledge assistant for University of Regina resources that replaces guesswork with vector retrieval and verifiable source citations.
 
-- Local and cloud LLMs
-- RAG and semantic retrieval
-- AI agents and orchestration
-- Evaluation and reliability
+`Next.js` `TypeScript` `Embeddings` `Vector Retrieval`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-### Accessible Technology
+#### [MindScope AI](https://github.com/CodingRaemajor/MindScopeAI) `VECTOR SEARCH`
+Semantic exploration engine built for mental-health text analysis across **86,000+ indexed posts** using dense embeddings.
 
-- Offline-first products
-- Multilingual learning
-- Low-connectivity deployment
-- Privacy-focused design
+`Python` `NLP` `MongoDB Atlas Vector Search`
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Security and Applied ML
+#### [MediLink AI](https://github.com/CodingRaemajor/MediLinkAI) `HEALTHTECH`
+Rural-access healthcare support platform combining structured symptom triage with automated emergency alerting workflows.
 
-- Phishing detection
-- Adversarial AI
-- Anomaly detection
-- Secure data workflows
+`Python` `Streamlit` `AWS SNS` `DynamoDB`
+
+</td>
+<td width="50%" valign="top">
+
+#### [FraudGuardAI](https://github.com/CodingRaemajor/FraudGuardAI) `SECURITY`
+AI-driven phishing, fraud, and suspicious-message triage workflow built for the **Salesforce Agentforce Hackathon**.
+
+`Salesforce Agentforce` `AI Workflows` `Security Design`
 
 </td>
 </tr>
 </table>
 
-## Highlights
+<details>
+<summary><strong>Archive — Applied ML, Finance & Hackathon Builds (4 more)</strong></summary>
+<br />
 
-- Building **Offklass** as a real Android learning product with offline media and on-device AI
-- Developed **ClinicQ** for **UR HACKS** to explore local healthcare queue management
-- Built **FraudGuardAI** through the **Salesforce Agentforce Hackathon**
-- Worked on AI challenges involving **Perplexity**, **Google Cloud**, and **MongoDB**
-- Contributed to projects across EdTech, healthcare, cybersecurity, finance, and IoT
-- Continuously improving product management, system architecture, and team leadership skills
+| System | Scope | Core Stack |
+| --- | --- | --- |
+| [**IoT Anomaly Detector**](https://github.com/CodingRaemajor/IoT_Anomaly_Detector) | Real-time machine learning pipeline for flagging abnormal patterns in streaming sensor feeds. | `Python` `ML` `Streaming Data` |
+| [**StockMarketBot**](https://github.com/CodingRaemajor/StockMarketBot) | Automated technical indicator analysis, charting, and portfolio alert engine. | `Python` `Financial Analytics` `Automation` |
+| [**ClinicQ**](https://github.com/CodingRaemajor/reginahealthcare) | Local healthcare queue-management system built at **UR HACKS**. | `Full-Stack` `Healthcare Workflows` |
+| **AI Ecosystem Challenges** | Technical sprint builds across **Perplexity**, **Google Cloud**, and **MongoDB** tracks. | `LLMs` `Cloud` `Vector DBs` |
 
-## How I Work
+</details>
 
-I prefer projects where technology solves a clear problem rather than existing only as a demonstration. My development process emphasizes:
+---
 
-1. Understanding the user and operating environment
-2. Building the smallest useful version of the product
-3. Testing on real devices and realistic workflows
-4. Improving reliability, usability, and performance
-5. Documenting decisions so the project can scale beyond one developer
+### Stack by Layer
 
-## Connect
+| Layer | Technologies |
+| --- | --- |
+| **Inference & ML** | `Python` `C++` `llama.cpp` `Quantized Models` `RAG` `Embeddings` `Vector Search` `NLP` `Adversarial AI` `OpenAI API` |
+| **Client & Mobile** | `TypeScript` `JavaScript` `React` `Next.js` `React Native` `Expo` `Tailwind CSS` |
+| **Backend & Storage** | `FastAPI` `Flask` `Node.js` `REST APIs` `PostgreSQL` `MongoDB Atlas` `AsyncStorage` |
+| **Infra, Tools & 3D** | `AWS` `Google Cloud` `Vercel` `Salesforce Agentforce` `Git` `Android Studio` `Blender` `AutoCAD` |
 
-- **Portfolio:** [parth-portfolio-main.vercel.app](https://parth-portfolio-main.vercel.app/)
-- **LinkedIn:** [Parth Patel](https://www.linkedin.com/in/parth-patel-4036272a4/)
-- **GitHub:** [@CodingRaemajor](https://github.com/CodingRaemajor)
-- **Email:** [iparth2166@gmail.com](mailto:iparth2166@gmail.com)
+---
+
+### Engineering Bias
+
+```diff
+- Cloud-only AI demos that collapse the second the network drops
++ Local-first systems verified on real devices under real constraints
+
+- Black-box LLM wrappers that hallucinate with confidence
++ Grounded retrieval pipelines with explicit, auditable citations
+
+- Over-engineered roadmaps that never leave localhost
++ Smallest useful ship → device testing → ruthless iteration
+```
 
 ---
 
 <div align="center">
 
-### Building intelligent products that remain useful beyond perfect connectivity.
-
-Open to collaborations involving **AI, EdTech, mobile development, accessibility, and security-focused systems**.
+<sub>Open to engineering collaborations in <strong>on-device AI, EdTech, accessible mobile systems, and applied security</strong>.</sub>
+<br />
+<sub><a href="https://parth-portfolio-main.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/parth-patel-4036272a4/">LinkedIn</a> · <a href="mailto:iparth2166@gmail.com">Email</a></sub>
 
 </div>
