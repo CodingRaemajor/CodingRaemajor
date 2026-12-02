@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%" role="img" aria-label="Parth Patel — Software Systems Engineering, Edge AI &amp; EdTech">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="60%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E0E7FF" />
+    </linearGradient>
+
+    <radialGradient id="chart-glow" cx="82%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="planet-light" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#4338CA" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </radialGradient>
+
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 6.5s ease-in-out infinite 1.4s; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .orbit-slow { transform-origin: 738px 130px; animation: spin 28s linear infinite; }
+      .orbit-med { transform-origin: 738px 130px; animation: spin 16s linear infinite reverse; }
+      .orbit-fast { transform-origin: 738px 130px; animation: spin 10s linear infinite; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.85; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  
+  <rect width="900" height="260" rx="14" fill="url(#bg-light)" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect width="900" height="260" rx="14" fill="url(#chart-glow)" />
+
+  
+  <g stroke="#CBD5E1" stroke-width="0.7" opacity="0.7">
+    <line x1="0" y1="65" x2="900" y2="65" />
+    <line x1="0" y1="195" x2="900" y2="195" />
+    <line x1="590" y1="0" x2="590" y2="260" stroke-dasharray="3 5" />
+    <line x1="738" y1="0" x2="738" y2="260" stroke-dasharray="2 6" />
+  </g>
+
+  
+  <g fill="#475569">
+    <circle cx="88" cy="28" r="1.2" class="twinkle-a" />
+    <circle cx="215" cy="48" r="1.0" class="twinkle-b" />
+    <circle cx="372" cy="24" r="1.2" class="twinkle-a" />
+    <circle cx="486" cy="52" r="0.9" class="twinkle-b" />
+    <circle cx="628" cy="36" r="1.1" class="twinkle-a" />
+    <circle cx="842" cy="34" r="1.3" class="twinkle-b" />
+    <circle cx="855" cy="218" r="1.2" class="twinkle-a" />
+    <circle cx="614" cy="228" r="1.0" class="twinkle-b" />
+    <circle cx="320" cy="242" r="1.1" class="twinkle-a" />
+  </g>
+
+  
+  <g stroke="#0284C7" stroke-width="1.3" opacity="0.65" fill="none">
+    <path d="M18 32 L18 18 L32 18" />
+    <path d="M868 18 L882 18 L882 32" />
+    <path d="M18 228 L18 242 L32 242" />
+    <path d="M868 242 L882 242 L882 228" />
+  </g>
+
+  
+  <circle cx="54" cy="44" r="3.5" fill="#059669" class="pulse-dot" />
+  <text x="68" y="48" fill="#475569" font-size="11" letter-spacing="1.6" class="mono">
+    TELEMETRY ACTIVE // 50.45° N, 104.62° W // LOCAL-FIRST
+  </text>
+
+  
+  <text x="48" y="108" fill="#0F172A" font-size="42" font-weight="800" letter-spacing="5" class="sans">
+    PARTH PATEL
+  </text>
+  <text x="50" y="135" fill="#0369A1" font-size="12.5" font-weight="700" letter-spacing="2.2" class="mono">
+    SOFTWARE SYSTEMS ENGINEERING · EDGE AI &amp; EDTECH
+  </text>
+
+  
+  <rect x="48" y="152" width="460" height="1.5" fill="url(#accent-line-light)" />
+
+  
+  <text x="48" y="182" fill="#334155" font-size="14.5" class="sans">
+    Most AI goes dark when the signal drops. I engineer what runs off-grid.
+  </text>
+
+  
+  <g class="mono" font-size="10.5" font-weight="600">
+    <rect x="48" y="204" width="154" height="24" rx="5" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.5" />
+    <text x="125" y="220" text-anchor="middle" fill="#0369A1">PAYLOAD: OFFKLASS</text>
+
+    <rect x="212" y="204" width="144" height="24" rx="5" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.45" />
+    <text x="284" y="220" text-anchor="middle" fill="#4338CA">ON-DEVICE LLMS</text>
+
+    <rect x="366" y="204" width="136" height="24" rx="5" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.45" />
+    <text x="434" y="220" text-anchor="middle" fill="#047857">ZERO-WIFI READY</text>
+  </g>
+
+  
+  <g>
+    <circle cx="738" cy="130" r="96" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 5" />
+    <circle cx="738" cy="130" r="68" fill="none" stroke="#4F46E5" stroke-width="1.1" stroke-opacity="0.5" />
+    <circle cx="738" cy="130" r="44" fill="none" stroke="#0284C7" stroke-width="1.1" stroke-opacity="0.55" />
+    <ellipse cx="738" cy="130" rx="56" ry="15" transform="rotate(-22 738 130)" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.65" />
+
+    
+    <circle cx="738" cy="130" r="24" fill="url(#planet-light)" />
+
+    
+    <g class="orbit-slow">
+      <circle cx="738" cy="34" r="4" fill="#0284C7" />
+    </g>
+    <g class="orbit-med">
+      <circle cx="806" cy="130" r="3.2" fill="#4F46E5" />
+    </g>
+    <g class="orbit-fast">
+      <circle cx="738" cy="174" r="2.6" fill="#059669" />
+    </g>
+
+    
+    <text x="738" y="246" text-anchor="middle" fill="#64748B" font-size="9.5" letter-spacing="1.8" class="mono">
+      ORBITAL NODE · CODINGRAEMAJOR
+    </text>
+  </g>
+</svg>
